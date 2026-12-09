@@ -105,10 +105,10 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Sản phẩm AI: <!-- Điền: một câu, sản phẩm làm gì, cho ai -->
+- Họ và tên: Mai Lâm Tấn Đạt
+- Mã học viên: 2A202603645
+- Lớp: K5 - Track 1 - H201
+- Sản phẩm AI: StickySync, trợ lý AI gom ghi chú đa nguồn thành danh sách việc cần làm có nhắc hạn dành cho sinh viên và người đi làm trẻ.
 
 | Nhiệm vụ | File |
 |---|---|
